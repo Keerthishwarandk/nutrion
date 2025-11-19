@@ -1,0 +1,40 @@
+{
+    "fruits_calories": [
+        {
+            "fruit_name": "Apple",
+            "calories_per_100g": 52
+        },
+        {
+            "fruit_name": "Banana",
+            "calories_per_100g": 89
+        },
+        {
+            "fruit_name": "Cherry",
+            "calories_per_100g": 63
+        },
+        {
+            "fruit_name": "Chickoo (Sapota)",
+            "calories_per_100g": 83
+        },
+        {
+            "fruit_name": "Grapes",
+            "calories_per_100g": 69
+        },
+        {
+            "fruit_name": "Kiwi",
+            "calories_per_100g": 61
+        },
+        {
+            "fruit_name": "Mango",
+            "calories_per_100g": 60
+        },
+        {
+            "fruit_name": "Orange",
+            "calories_per_100g": 47
+        },
+        {
+            "fruit_name": "Strawberry",
+            "calories_per_100g": 32
+        }
+    ]
+}
